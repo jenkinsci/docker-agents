@@ -221,7 +221,7 @@ $ make show
       "context": ".",
       "dockerfile": "alpine/Dockerfile",
       "args": {
-        "ALPINE_TAG": "3.24.4",
+        "ALPINE_TAG": "3.25.0",
         "VERSION": "3396.ve02b_5cde31b_2"
       },
       "tags": [
