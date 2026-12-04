@@ -221,14 +221,14 @@ $ make show
       "context": ".",
       "dockerfile": "alpine/Dockerfile",
       "args": {
-        "ALPINE_TAG": "3.24.4",
+        "ALPINE_TAG": "3.25.0",
         "VERSION": "3396.ve02b_5cde31b_2"
       },
       "tags": [
         "docker.io/jenkins/agent:alpine",
         "docker.io/jenkins/agent:latest-alpine",
-        "docker.io/jenkins/agent:alpine3.24",
-        "docker.io/jenkins/agent:latest-alpine3.24",
+        "docker.io/jenkins/agent:alpine3.25",
+        "docker.io/jenkins/agent:latest-alpine3.25",
       ],
       "target": "agent",
       "platforms": [
@@ -258,9 +258,9 @@ docker.io/hlemeur/agent:3386.v353e57a_1b_ea_0-3 (agent_debian_jdk21)
 docker.io/hlemeur/agent:3386.v353e57a_1b_ea_0-3-alpine (agent_alpine_jdk21)
 docker.io/hlemeur/agent:3386.v353e57a_1b_ea_0-3-alpine-jdk21 (agent_alpine_jdk21)
 docker.io/hlemeur/agent:3386.v353e57a_1b_ea_0-3-alpine-jdk25 (agent_alpine_jdk25)
-docker.io/hlemeur/agent:3386.v353e57a_1b_ea_0-3-alpine3.24 (agent_alpine_jdk21)
-docker.io/hlemeur/agent:3386.v353e57a_1b_ea_0-3-alpine3.24-jdk21 (agent_alpine_jdk21)
-docker.io/hlemeur/agent:3386.v353e57a_1b_ea_0-3-alpine3.24-jdk25 (agent_alpine_jdk25)
+docker.io/hlemeur/agent:3386.v353e57a_1b_ea_0-3-alpine3.25 (agent_alpine_jdk21)
+docker.io/hlemeur/agent:3386.v353e57a_1b_ea_0-3-alpine3.25-jdk21 (agent_alpine_jdk21)
+docker.io/hlemeur/agent:3386.v353e57a_1b_ea_0-3-alpine3.25-jdk25 (agent_alpine_jdk25)
 docker.io/hlemeur/agent:3386.v353e57a_1b_ea_0-3-jdk21 (agent_debian_jdk21)
 docker.io/hlemeur/agent:3386.v353e57a_1b_ea_0-3-jdk21-nanoserver-ltsc2022 (agent_nanoserver-ltsc2022_jdk21)
 docker.io/hlemeur/agent:3386.v353e57a_1b_ea_0-3-jdk21-nanoserver-ltsc2025 (agent_nanoserver-ltsc2025_jdk21)
@@ -281,9 +281,9 @@ docker.io/hlemeur/agent:3386.v353e57a_1b_ea_0-3-windowsservercore-ltsc2025 (agen
 docker.io/hlemeur/agent:alpine (agent_alpine_jdk21)
 docker.io/hlemeur/agent:alpine-jdk21 (agent_alpine_jdk21)
 docker.io/hlemeur/agent:alpine-jdk25 (agent_alpine_jdk25)
-docker.io/hlemeur/agent:alpine3.24 (agent_alpine_jdk21)
-docker.io/hlemeur/agent:alpine3.24-jdk21 (agent_alpine_jdk21)
-docker.io/hlemeur/agent:alpine3.24-jdk25 (agent_alpine_jdk25)
+docker.io/hlemeur/agent:alpine3.25 (agent_alpine_jdk21)
+docker.io/hlemeur/agent:alpine3.25-jdk21 (agent_alpine_jdk21)
+docker.io/hlemeur/agent:alpine3.25-jdk25 (agent_alpine_jdk25)
 docker.io/hlemeur/agent:jdk21 (agent_debian_jdk21)
 docker.io/hlemeur/agent:jdk21-nanoserver-ltsc2022 (agent_nanoserver-ltsc2022_jdk21)
 docker.io/hlemeur/agent:jdk21-nanoserver-ltsc2025 (agent_nanoserver-ltsc2025_jdk21)
@@ -298,9 +298,9 @@ docker.io/hlemeur/agent:latest (agent_debian_jdk21)
 docker.io/hlemeur/agent:latest-alpine (agent_alpine_jdk21)
 docker.io/hlemeur/agent:latest-alpine-jdk21 (agent_alpine_jdk21)
 docker.io/hlemeur/agent:latest-alpine-jdk25 (agent_alpine_jdk25)
-docker.io/hlemeur/agent:latest-alpine3.24 (agent_alpine_jdk21)
-docker.io/hlemeur/agent:latest-alpine3.24-jdk21 (agent_alpine_jdk21)
-docker.io/hlemeur/agent:latest-alpine3.24-jdk25 (agent_alpine_jdk25)
+docker.io/hlemeur/agent:latest-alpine3.25 (agent_alpine_jdk21)
+docker.io/hlemeur/agent:latest-alpine3.25-jdk21 (agent_alpine_jdk21)
+docker.io/hlemeur/agent:latest-alpine3.25-jdk25 (agent_alpine_jdk25)
 docker.io/hlemeur/agent:latest-jdk21 (agent_debian_jdk21)
 docker.io/hlemeur/agent:latest-jdk25 (agent_debian_jdk25)
 docker.io/hlemeur/agent:latest-rhel-ubi9 (agent_rhel_ubi9_jdk21)
@@ -323,9 +323,9 @@ docker.io/hlemeur/inbound-agent:3386.v353e57a_1b_ea_0-3 (inbound-agent_debian_jd
 docker.io/hlemeur/inbound-agent:3386.v353e57a_1b_ea_0-3-alpine (inbound-agent_alpine_jdk21)
 docker.io/hlemeur/inbound-agent:3386.v353e57a_1b_ea_0-3-alpine-jdk21 (inbound-agent_alpine_jdk21)
 docker.io/hlemeur/inbound-agent:3386.v353e57a_1b_ea_0-3-alpine-jdk25 (inbound-agent_alpine_jdk25)
-docker.io/hlemeur/inbound-agent:3386.v353e57a_1b_ea_0-3-alpine3.24 (inbound-agent_alpine_jdk21)
-docker.io/hlemeur/inbound-agent:3386.v353e57a_1b_ea_0-3-alpine3.24-jdk21 (inbound-agent_alpine_jdk21)
-docker.io/hlemeur/inbound-agent:3386.v353e57a_1b_ea_0-3-alpine3.24-jdk25 (inbound-agent_alpine_jdk25)
+docker.io/hlemeur/inbound-agent:3386.v353e57a_1b_ea_0-3-alpine3.25 (inbound-agent_alpine_jdk21)
+docker.io/hlemeur/inbound-agent:3386.v353e57a_1b_ea_0-3-alpine3.25-jdk21 (inbound-agent_alpine_jdk21)
+docker.io/hlemeur/inbound-agent:3386.v353e57a_1b_ea_0-3-alpine3.25-jdk25 (inbound-agent_alpine_jdk25)
 docker.io/hlemeur/inbound-agent:3386.v353e57a_1b_ea_0-3-jdk21 (inbound-agent_debian_jdk21)
 docker.io/hlemeur/inbound-agent:3386.v353e57a_1b_ea_0-3-jdk21-nanoserver-ltsc2022 (inbound-agent_nanoserver-ltsc2022_jdk21)
 docker.io/hlemeur/inbound-agent:3386.v353e57a_1b_ea_0-3-jdk21-nanoserver-ltsc2025 (inbound-agent_nanoserver-ltsc2025_jdk21)
@@ -346,9 +346,9 @@ docker.io/hlemeur/inbound-agent:3386.v353e57a_1b_ea_0-3-windowsservercore-ltsc20
 docker.io/hlemeur/inbound-agent:alpine (inbound-agent_alpine_jdk21)
 docker.io/hlemeur/inbound-agent:alpine-jdk21 (inbound-agent_alpine_jdk21)
 docker.io/hlemeur/inbound-agent:alpine-jdk25 (inbound-agent_alpine_jdk25)
-docker.io/hlemeur/inbound-agent:alpine3.24 (inbound-agent_alpine_jdk21)
-docker.io/hlemeur/inbound-agent:alpine3.24-jdk21 (inbound-agent_alpine_jdk21)
-docker.io/hlemeur/inbound-agent:alpine3.24-jdk25 (inbound-agent_alpine_jdk25)
+docker.io/hlemeur/inbound-agent:alpine3.25 (inbound-agent_alpine_jdk21)
+docker.io/hlemeur/inbound-agent:alpine3.25-jdk21 (inbound-agent_alpine_jdk21)
+docker.io/hlemeur/inbound-agent:alpine3.25-jdk25 (inbound-agent_alpine_jdk25)
 docker.io/hlemeur/inbound-agent:jdk21 (inbound-agent_debian_jdk21)
 docker.io/hlemeur/inbound-agent:jdk21-nanoserver-ltsc2022 (inbound-agent_nanoserver-ltsc2022_jdk21)
 docker.io/hlemeur/inbound-agent:jdk21-nanoserver-ltsc2025 (inbound-agent_nanoserver-ltsc2025_jdk21)
@@ -363,9 +363,9 @@ docker.io/hlemeur/inbound-agent:latest (inbound-agent_debian_jdk21)
 docker.io/hlemeur/inbound-agent:latest-alpine (inbound-agent_alpine_jdk21)
 docker.io/hlemeur/inbound-agent:latest-alpine-jdk21 (inbound-agent_alpine_jdk21)
 docker.io/hlemeur/inbound-agent:latest-alpine-jdk25 (inbound-agent_alpine_jdk25)
-docker.io/hlemeur/inbound-agent:latest-alpine3.24 (inbound-agent_alpine_jdk21)
-docker.io/hlemeur/inbound-agent:latest-alpine3.24-jdk21 (inbound-agent_alpine_jdk21)
-docker.io/hlemeur/inbound-agent:latest-alpine3.24-jdk25 (inbound-agent_alpine_jdk25)
+docker.io/hlemeur/inbound-agent:latest-alpine3.25 (inbound-agent_alpine_jdk21)
+docker.io/hlemeur/inbound-agent:latest-alpine3.25-jdk21 (inbound-agent_alpine_jdk21)
+docker.io/hlemeur/inbound-agent:latest-alpine3.25-jdk25 (inbound-agent_alpine_jdk25)
 docker.io/hlemeur/inbound-agent:latest-jdk21 (inbound-agent_debian_jdk21)
 docker.io/hlemeur/inbound-agent:latest-jdk25 (inbound-agent_debian_jdk25)
 docker.io/hlemeur/inbound-agent:latest-rhel-ubi9 (inbound-agent_rhel_ubi9_jdk21)
