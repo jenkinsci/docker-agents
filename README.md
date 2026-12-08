@@ -222,7 +222,7 @@ $ make show
       "dockerfile": "alpine/Dockerfile",
       "args": {
         "ALPINE_TAG": "3.25.0",
-        "VERSION": "3396.ve02b_5cde31b_2"
+        "VERSION": "3398.v6017b_7079644"
       },
       "tags": [
         "docker.io/jenkins/agent:alpine",
