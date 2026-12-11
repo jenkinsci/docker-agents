@@ -1,4 +1,4 @@
-ARG UBI9_TAG=9.9-1796806372
+ARG UBI9_TAG=9.9-1796882340
 FROM registry.access.redhat.com/ubi9/ubi:"${UBI9_TAG}" AS jre-build
 
 SHELL ["/bin/bash", "-e", "-u", "-o", "pipefail", "-c"]
