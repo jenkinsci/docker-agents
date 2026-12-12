@@ -55,7 +55,7 @@ variable "DEBIAN_RELEASE" {
 }
 
 variable "UBI9_TAG" {
-  default = "9.9-1796882340"
+  default = "9.9-1796766406"
 }
 
 # Set this value to a specific Windows version to override Windows versions to build returned by windowsversions function
