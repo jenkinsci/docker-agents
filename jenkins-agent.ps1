@@ -90,7 +90,10 @@ if(![System.String]::IsNullOrWhiteSpace($Cmd)) {
             if($var.Value -is [System.String]) {
                 $var.Value = $envVar.Value
             } elseif($var.Value -is [System.Management.Automation.SwitchParameter]) {
-                $var.Value = [bool]$envVar.Value
+                # as in jenkins-agent, only "true" turns the switch on
+                if($envVar.Value.Trim() -eq 'true') {
+                    $var.Value = $true
+                }
             }
         }
         if($var.Value -is [System.String]) {
