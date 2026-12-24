@@ -15,7 +15,7 @@ variable "java_releases_in_preview" {
 }
 
 variable "REMOTING_VERSION" {
-  default = "3398.v6017b_7079644"
+  default = "3402.vb_78260a_fb_478"
 }
 
 variable "REGISTRY" {
