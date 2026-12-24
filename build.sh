@@ -7,7 +7,7 @@ OPTIND=1
 
 target="build"
 build_number="1"
-remoting_version="3398.v6017b_7079644"
+remoting_version="3402.vb_78260a_fb_478"
 exit_result=0
 
 function exit_if_error() {
